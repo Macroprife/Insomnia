@@ -1,0 +1,186 @@
+[
+  {
+    "id": "DREAM_CATCHER",
+    "name": "捕梦网",
+    "icon": "🕸️",
+    "desc": "编织精美的网，可以捕获噩梦。使用后跳过一次战斗。",
+    "effect": "skip_combat",
+    "consumable": true
+  },
+  {
+    "id": "MOON_STONE",
+    "name": "月光石",
+    "icon": "🌙",
+    "desc": "散发柔和光芒的石头。使用后恢复30点清醒值。",
+    "effect": "heal",
+    "value": 30,
+    "consumable": true
+  },
+  {
+    "id": "MEMORY_SHARD",
+    "name": "记忆碎片",
+    "icon": "💎",
+    "desc": "闪烁着微光的水晶碎片。使用后获得50认知碎片。",
+    "effect": "gain_cognition",
+    "value": 50,
+    "consumable": true
+  },
+  {
+    "id": "SMOKE_BOMB",
+    "name": "烟雾弹",
+    "icon": "💨",
+    "desc": "一团迷幻的烟雾。使用后立即逃离战斗。",
+    "effect": "flee",
+    "consumable": true
+  },
+  {
+    "id": "MIRROR_SHARD",
+    "name": "真相碎片",
+    "icon": "🪞",
+    "desc": "能照见梦境本质的镜子碎片。使用后可以看到NPC的真实记忆。",
+    "effect": "reveal_npc",
+    "consumable": true
+  },
+  {
+    "id": "LUCID_POTION",
+    "name": "清醒药剂",
+    "icon": "🧪",
+    "desc": "散发薄荷味的药水。使用后恢复20点想象力。",
+    "effect": "restore_imagination",
+    "value": 20,
+    "consumable": true
+  },
+  {
+    "id": "ECHO_BOTTLE",
+    "name": "回声瓶",
+    "icon": "🫙",
+    "desc": "装着你上一句话的回声。使用后NPC会重复它最后的记忆。",
+    "effect": "reveal_npc",
+    "consumable": true
+  },
+  {
+    "id": "DREAM_INK",
+    "name": "梦墨",
+    "icon": "🖤",
+    "desc": "永不干涸的墨水。使用后获得30想象力。",
+    "effect": "restore_imagination",
+    "value": 30,
+    "consumable": true
+  },
+  {
+    "id": "VOID_LANTERN",
+    "name": "虚空灯笼",
+    "icon": "🏮",
+    "desc": "照亮不存在的角落。使用后跳过一次遭遇（非战斗）。",
+    "effect": "skip_encounter",
+    "consumable": true
+  },
+  {
+    "id": "MEMORY_THREAD",
+    "name": "记忆丝线",
+    "icon": "🧵",
+    "desc": "连接断裂的记忆。使用后恢复25清醒值和15想象力。",
+    "effect": "heal_both",
+    "value": { "hp": 25, "mp": 15 },
+    "consumable": true
+  },
+  {
+    "id": "PARADOX_COIN",
+    "name": "悖论硬币",
+    "icon": "🪙",
+    "desc": "正反两面都是正面。使用后获得随机效果（高风险高回报）。",
+    "effect": "random_boost",
+    "consumable": true
+  },
+  {
+    "id": "SHADOW_CLOAK",
+    "name": "暗影斗篷",
+    "icon": "🧥",
+    "desc": "穿上后暂时隐身。使用后下一次战斗敌人攻击力减半。",
+    "effect": "combat_shield",
+    "value": 0.5,
+    "consumable": true
+  },
+  {
+    "id": "GLASS_EYE",
+    "name": "玻璃之眼",
+    "icon": "👁️",
+    "desc": "一颗通透的玻璃眼球。持有时房间描述多1个细节。",
+    "effect": "detail_bonus",
+    "consumable": false
+  },
+  {
+    "id": "LUCKY_DICE",
+    "name": "幸运骰子",
+    "icon": "🎲",
+    "desc": "总是掷出6的骰子。持有时所有判定+1加值。",
+    "effect": "dice_bonus",
+    "value": 1,
+    "consumable": false
+  },
+  {
+    "id": "DREAM_COMPASS",
+    "name": "梦境罗盘",
+    "icon": "🧭",
+    "desc": "指向最深处。持有时层级推进阈值-2房间。",
+    "effect": "layer_accelerator",
+    "value": 2,
+    "consumable": false
+  },
+  {
+    "id": "COGNITION_MAGNET",
+    "name": "认知磁铁",
+    "icon": "🧲",
+    "desc": "吸引附近的碎片。持有时认知碎片获取+15%。",
+    "effect": "cognition_boost",
+    "value": 0.15,
+    "consumable": false
+  },
+  {
+    "id": "PHANTOM_RING",
+    "name": "幻影戒指",
+    "icon": "💍",
+    "desc": "戴上后手指变成半透明。持有时逃跑成功率+20%。",
+    "effect": "flee_boost",
+    "value": 0.2,
+    "consumable": false
+  },
+  {
+    "id": "BLEEDING_CLOCK",
+    "name": "流血的时钟",
+    "icon": "🕐",
+    "desc": "指针在滴血。每走3个房间损失5清醒值，但认知碎片获取+50%。",
+    "effect": "cursed_cognition",
+    "value": { "drain": 5, "interval": 3, "boost": 0.5 },
+    "cursed": true,
+    "consumable": false
+  },
+  {
+    "id": "SMILING_MASK",
+    "name": "微笑面具",
+    "icon": "😊",
+    "desc": "戴上就摘不下来。NPC永远友好，但你无法逃跑。",
+    "effect": "cursed_diplomacy",
+    "cursed": true,
+    "consumable": false
+  },
+  {
+    "id": "WEIGHTLESS_FEATHER",
+    "name": "失重的羽毛",
+    "icon": "🪶",
+    "desc": "永远向上飘。精力消耗减半，但无法获得道具掉落。",
+    "effect": "cursed_lightness",
+    "cursed": true,
+    "consumable": false
+  },
+  {
+    "id": "MIRROR_FRAGMENTS",
+    "name": "碎裂的镜片",
+    "icon": "🔮",
+    "desc": "映出无数个自己。每次探索有10%概率获得双倍奖励，但也有10%概率遇到额外敌人。",
+    "effect": "cursed_mirror",
+    "value": { "doubleChance": 0.1, "enemyChance": 0.1 },
+    "cursed": true,
+    "consumable": false
+  }
+]

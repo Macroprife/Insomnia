@@ -1,0 +1,8 @@
+[
+  {"id":"ANXIETY","name":"焦虑","icon":"😰","desc":"你带着不安入睡。第一层梦境色调偏暗，更容易遭遇梦魇。","modifier":{"combatChance":0.05,"tone":"dark"}},
+  {"id":"CURIOSITY","name":"好奇","icon":"✨","desc":"你带着期待入睡。第一层梦境更明亮，探索奖励+10%。","modifier":{"cognitionBonus":0.1,"tone":"bright"}},
+  {"id":"SADNESS","name":"忧郁","icon":"🌧️","desc":"你带着心事入睡。第一层梦境多雨，NPC更愿意倾诉。","modifier":{"npcMemoryChance":0.5,"tone":"melancholy"}},
+  {"id":"EXHAUSTION","name":"疲惫","icon":"😴","desc":"你精疲力竭地入睡。第一层梦境更平静，清醒值消耗减半。","modifier":{"damageReduction":0.5,"tone":"calm"}},
+  {"id":"CHAOS","name":"混沌","icon":"🌀","desc":"每局随机附加一个modifier，改变游戏体验。","modifier":{"random":true},"unlock":"totalRuns>=7"},
+  {"id":"LUCID_DREAM","name":"清醒梦","icon":"🌙","desc":"开局+15想象力加成。","modifier":{"imaginationBonus":15},"unlock":"totalRuns>=15"}
+]

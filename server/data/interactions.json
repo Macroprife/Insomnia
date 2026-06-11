@@ -1,0 +1,17 @@
+[
+  { "keyword": "霓虹", "result": "你触碰了霓虹灯，指尖传来微弱的电流。+5认知碎片。", "effect": "cognition", "value": 5 },
+  { "keyword": "月光", "result": "月光洒在你身上，感到一阵温暖。+10清醒值。", "effect": "heal", "value": 10 },
+  { "keyword": "钟声", "result": "你循着钟声走去，发现了一个隐藏的时钟。时钟倒转了一圈。+15想象力。", "effect": "imagination", "value": 15 },
+  { "keyword": "心跳", "result": "你把手放在心跳声传来的地方，墙壁裂开了。里面是一个空房间，什么也没有。但你感到安心。+5清醒值。", "effect": "heal", "value": 5 },
+  { "keyword": "书", "result": "你翻开了一本书，书页上的文字开始跳舞。你读懂了一行。+10认知碎片。", "effect": "cognition", "value": 10 },
+  { "keyword": "花", "result": "你闻了闻花香，想起了一个遗忘的记忆。+5认知碎片。", "effect": "cognition", "value": 5 },
+  { "keyword": "雨", "result": "你伸出手接住了雨滴。雨滴是温热的，像眼泪。+5清醒值。", "effect": "heal", "value": 5 },
+  { "keyword": "影子", "result": "你试图和自己的影子对话。影子没有回答，但你感到不那么孤独了。+5想象力。", "effect": "imagination", "value": 5 },
+  { "keyword": "门", "result": "你推开了一扇不存在的门。门后是一面镜子，映出了另一个你。+10认知碎片。", "effect": "cognition", "value": 10 },
+  { "keyword": "光", "result": "你追逐着光点，光点在你手心炸开成烟花。+5想象力。", "effect": "imagination", "value": 5 },
+  { "keyword": "声音", "result": "你顺着声音走去，发现了一台老式收音机。收音机里播放着你童年的歌。+10清醒值。", "effect": "heal", "value": 10 },
+  { "keyword": "雾", "result": "你走进雾中，雾气像丝绸一样缠绕在你身上。+5清醒值。", "effect": "heal", "value": 5 },
+  { "keyword": "雪", "result": "你接住一片雪花，雪花在手心融化成一滴水。水滴里映出了一个遥远的地方。+10认知碎片。", "effect": "cognition", "value": 10 },
+  { "keyword": "墙", "result": "你敲了敲墙壁，墙壁发出了空洞的回声。+5认知碎片。", "effect": "cognition", "value": 5 },
+  { "keyword": "裂缝", "result": "你把手伸进裂缝，摸到了一个冰冷的东西。是一枚硬币。+15认知碎片。", "effect": "cognition", "value": 15 }
+]

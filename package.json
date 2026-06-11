@@ -1,0 +1,15 @@
+{
+  "name": "oneironaut",
+  "version": "0.1.0",
+  "description": "深层梦呓 - AI驱动的文字肉鸽游戏",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "node server/index.js",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.0"
+  }
+}
